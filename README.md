@@ -1,0 +1,1 @@
+# Theyllor-Gil-A-dupla-dinamica
